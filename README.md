@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # AI-Based Smart Waste Segregation Agent
 
@@ -45,3 +46,6 @@ Enter your name here.
 
 ## Course
 BTAM531 Artificial Intelligence
+=======
+# AI
+>>>>>>> 726e13bc43720daa613c48a074c2ad61780ae49c
